@@ -1,0 +1,408 @@
+{
+ "updated_at": "2026-12-19",
+ "count": 16,
+ "mirrors": [
+  {
+   "slug": "amcl",
+   "name": "AMCL",
+   "version": "v1.0.8",
+   "description": "AMCL 鸿蒙版 Minecraft Java 版启动器，侧载安装包（.hap）。",
+   "license": "GPL-3.0",
+   "platform": "harmony",
+   "category": "starter",
+   "size_bytes": 126737480,
+   "source_url": "https://github.com/LZZLHY/amcl",
+   "homepage": "https://github.com/LZZLHY/amcl",
+   "files": [
+    {
+     "name": "amcl-v1.0.8-sideload-unsigned.hap",
+     "size": 126737480,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/amcl-v1.0.8/amcl-v1.0.8-sideload-unsigned.hap",
+     "platform": "android"
+    }
+   ],
+   "updated_at": "2026-12-19"
+  },
+  {
+   "slug": "axolotl",
+   "name": "Axolotl Launcher",
+   "version": "v1.11.6",
+   "description": "Axolotl 跨平台 Minecraft 启动器，支持 Windows / macOS / Linux。",
+   "license": "GPL-3.0",
+   "platform": "cross",
+   "category": "starter",
+   "size_bytes": 366231013,
+   "source_url": "https://github.com/Mystic-Stars/Axolotl",
+   "homepage": "https://www.axlmc.org",
+   "files": [
+    {
+     "name": "Axolotl.Launcher_1.11.6_amd64.deb",
+     "size": 97831918,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/axolotl-v1.11.6/Axolotl.Launcher_1.11.6_amd64.deb",
+     "platform": "linux"
+    },
+    {
+     "name": "Axolotl.Launcher_1.11.6_universal.dmg",
+     "size": 186262601,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/axolotl-v1.11.6/Axolotl.Launcher_1.11.6_universal.dmg",
+     "platform": "macos"
+    },
+    {
+     "name": "Axolotl_Launcher_1.11.6_x64_modern-setup.exe",
+     "size": 82136494,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/axolotl-v1.11.6/Axolotl_Launcher_1.11.6_x64_modern-setup.exe",
+     "platform": "windows"
+    }
+   ],
+   "updated_at": "2026-12-19"
+  },
+  {
+   "slug": "FoldCraftLauncher",
+   "name": "Fold Craft Launcher",
+   "version": "1.3.5.3",
+   "description": "FCL 安卓 Minecraft Java 版启动器，手机也能跑 PC 版整合包。",
+   "license": "GPL-3.0",
+   "platform": "android",
+   "category": "starter",
+   "size_bytes": 167222552,
+   "source_url": "https://github.com/FCL-Team/FoldCraftLauncher",
+   "homepage": "https://github.com/FCL-Team/FoldCraftLauncher",
+   "files": [
+    {
+     "name": "FCL-release-1.3.5.3-arm64-v8a.apk",
+     "size": 167222552,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/FoldCraftLauncher-1.3.5.3/FCL-release-1.3.5.3-arm64-v8a.apk",
+     "platform": "android"
+    }
+   ],
+   "updated_at": "2026-12-19"
+  },
+  {
+   "slug": "HMCL",
+   "name": "HMCL",
+   "version": "v3.17.3",
+   "description": "Hello Minecraft! Launcher，最老牌的跨平台 MC 启动器之一。",
+   "license": "GPL-3.0",
+   "platform": "cross",
+   "category": "starter",
+   "size_bytes": 23115472,
+   "source_url": "https://github.com/HMCL-dev/HMCL",
+   "homepage": "https://hmcl.huangyuhui.net/",
+   "files": [
+    {
+     "name": "HMCL-3.17.3.deb",
+     "size": 11005518,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/HMCL-v3.17.3/HMCL-3.17.3.deb",
+     "platform": "linux"
+    },
+    {
+     "name": "HMCL-3.17.3.exe",
+     "size": 12109954,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/HMCL-v3.17.3/HMCL-3.17.3.exe",
+     "platform": "windows"
+    }
+   ],
+   "updated_at": "2026-12-19"
+  },
+  {
+   "slug": "zpcl",
+   "name": "ZPCL Launcher",
+   "version": "v1.5.9",
+   "description": "安卓端的 PCL 风格 Minecraft 启动器。",
+   "license": "GPL-3.0",
+   "platform": "android",
+   "category": "starter",
+   "size_bytes": 188207750,
+   "source_url": "https://github.com/zuanxu53-hub/ZPCL-Launcher",
+   "homepage": "https://zpcl.fun/",
+   "files": [
+    {
+     "name": "ZPCL-Launcher-1.5.9-arm64-v8a.apk",
+     "size": 188207750,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/zpcl-v1.5.9/ZPCL-Launcher-1.5.9-arm64-v8a.apk",
+     "platform": "android"
+    }
+   ],
+   "updated_at": "2026-12-19"
+  },
+  {
+   "slug": "ZalithLauncher2",
+   "name": "Zalith Launcher 2",
+   "version": "2.9.3",
+   "description": "安卓 Minecraft Java 版启动器，界面接近 PCL2。",
+   "license": "GPL-3.0",
+   "platform": "android",
+   "category": "starter",
+   "size_bytes": 183785364,
+   "source_url": "https://github.com/ZalithLauncher/ZalithLauncher2",
+   "homepage": "https://zalithlauncher.cn/",
+   "files": [
+    {
+     "name": "ZalithLauncher-2.9.3-arm64-v8a.apk",
+     "size": 183785364,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/ZalithLauncher2-2.9.3/ZalithLauncher-2.9.3-arm64-v8a.apk",
+     "platform": "android"
+    }
+   ],
+   "updated_at": "2026-12-19"
+  },
+  {
+   "slug": "MobileGlues",
+   "name": "MobileGlues",
+   "version": "V2.0.1.1",
+   "description": "安卓平台的 OpenGL 转译层，给手机端 MC 补渲染兼容性。",
+   "license": "LGPL-2.1",
+   "platform": "android",
+   "category": "emulator",
+   "size_bytes": 11524835,
+   "source_url": "https://github.com/MobileGL-Dev/MobileGlues-release",
+   "homepage": "https://github.com/MobileGL-Dev/MobileGlues-release",
+   "files": [
+    {
+     "name": "MobileGlues_2.0.1.1.apk",
+     "size": 11524835,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/MobileGlues-V2.0.1.1/MobileGlues_2.0.1.1.apk",
+     "platform": "android"
+    }
+   ],
+   "updated_at": "2026-12-19"
+  },
+  {
+   "slug": "7zip",
+   "name": "7-Zip",
+   "version": "26.06",
+   "description": "7-Zip 官方压缩工具，Windows 64 位安装包，开源免费。",
+   "license": "LGPL-2.1",
+   "platform": "windows",
+   "category": "tool",
+   "size_bytes": 1659704,
+   "source_url": "https://github.com/ip7z/7zip",
+   "homepage": "https://www.7-zip.org/",
+   "files": [
+    {
+     "name": "7z2606-x64.exe",
+     "size": 1659704,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/7zip-26.06/7z2606-x64.exe",
+     "platform": "windows"
+    }
+   ],
+   "updated_at": "2026-12-19"
+  },
+  {
+   "slug": "FFmpeg",
+   "name": "FFmpeg (BtbN)",
+   "version": "latest",
+   "description": "BtbN 构建的 FFmpeg 预编译版，Windows / Linux 通用压缩包。",
+   "license": "GPL-3.0",
+   "platform": "cross",
+   "category": "tool",
+   "size_bytes": 271080814,
+   "source_url": "https://github.com/BtbN/FFmpeg-Builds",
+   "homepage": "",
+   "files": [
+    {
+     "name": "ffmpeg-master-latest-linux64-gpl.tar.xz",
+     "size": 65037816,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/FFmpeg-latest/ffmpeg-master-latest-linux64-gpl.tar.xz",
+     "platform": "linux"
+    },
+    {
+     "name": "ffmpeg-master-latest-win64-gpl.zip",
+     "size": 206042998,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/FFmpeg-latest/ffmpeg-master-latest-win64-gpl.zip",
+     "platform": "windows"
+    }
+   ],
+   "updated_at": "2026-12-19"
+  },
+  {
+   "slug": "ffmpeg-full",
+   "name": "FFmpeg Full",
+   "version": "2026.12.7-r3",
+   "description": "FFmpeg 全家桶安装包，内置完整编码器集合，免配置直接可用。",
+   "license": "GPL-3.0",
+   "platform": "windows",
+   "category": "tool",
+   "size_bytes": 29969488,
+   "source_url": "https://github.com/Dominic485649/ffmpeg-full",
+   "homepage": "https://github.com/Dominic485649/ffmpeg-full",
+   "files": [
+    {
+     "name": "ffmpeg-full-2026.12.7-r3-setup.exe",
+     "size": 29969488,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/ffmpeg-full-2026.12.7-r3/ffmpeg-full-2026.12.7-r3-setup.exe",
+     "platform": "windows"
+    }
+   ],
+   "updated_at": "2026-12-19"
+  },
+  {
+   "slug": "FFmpegFreeUI",
+   "name": "FFmpegFreeUI",
+   "version": "6.6.12",
+   "description": "FFmpeg 的 Windows 图形界面，拖入文件就能转码，不用记命令。",
+   "license": "MIT",
+   "platform": "windows",
+   "category": "tool",
+   "size_bytes": 15093920,
+   "source_url": "https://github.com/Lake1059/FFmpegFreeUI",
+   "homepage": "https://ffmpegfreeui.top",
+   "files": [
+    {
+     "name": "FFmpegFreeUI.x64.exe",
+     "size": 15093920,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/FFmpegFreeUI-6.6.12/FFmpegFreeUI.x64.exe",
+     "platform": "windows"
+    }
+   ],
+   "updated_at": "2026-12-19"
+  },
+  {
+   "slug": "FloralNotepaper",
+   "name": "Floral Notepaper",
+   "version": "v1.2.0",
+   "description": "花笺笔记，轻量本地笔记应用，跨平台。",
+   "license": "MIT",
+   "platform": "cross",
+   "category": "tool",
+   "size_bytes": 69103332,
+   "source_url": "https://github.com/Achilng/floral-notepaper",
+   "homepage": "https://github.com/Achilng/floral-notepaper",
+   "files": [
+    {
+     "name": "floral-notepaper_1.2.0_amd64.deb",
+     "size": 22915394,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/FloralNotepaper-v1.2.0/floral-notepaper_1.2.0_amd64.deb",
+     "platform": "linux"
+    },
+    {
+     "name": "floral-notepaper_1.2.0_aarch64.dmg",
+     "size": 26960578,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/FloralNotepaper-v1.2.0/floral-notepaper_1.2.0_aarch64.dmg",
+     "platform": "macos"
+    },
+    {
+     "name": "floral-notepaper_1.2.0_x64-setup.exe",
+     "size": 19227360,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/FloralNotepaper-v1.2.0/floral-notepaper_1.2.0_x64-setup.exe",
+     "platform": "windows"
+    }
+   ],
+   "updated_at": "2026-12-19"
+  },
+  {
+   "slug": "rikkahub",
+   "name": "RikkaHub",
+   "version": "3.4.0",
+   "description": "多模型 AI 聊天客户端，安卓端，支持自定义 API。",
+   "license": "Apache-2.0",
+   "platform": "android",
+   "category": "tool",
+   "size_bytes": 17176566,
+   "source_url": "https://github.com/rikkahub/rikkahub",
+   "homepage": "https://rikka-ai.com/",
+   "files": [
+    {
+     "name": "rikkahub-3.4.0-arm64-v8a.apk",
+     "size": 17176566,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/rikkahub-3.4.0/rikkahub-3.4.0-arm64-v8a.apk",
+     "platform": "android"
+    }
+   ],
+   "updated_at": "2026-12-19"
+  },
+  {
+   "slug": "flutter_server_box",
+   "name": "ServerBox",
+   "version": "v1.0.2129",
+   "description": "服务器状态监控面板，看 CPU / 内存 / 网络，跨平台。",
+   "license": "Apache-2.0",
+   "platform": "cross",
+   "category": "tool",
+   "size_bytes": 248666701,
+   "source_url": "https://github.com/LollipopKit/flutter_server_box",
+   "homepage": "https://serverbox.lollipopkit.com/?lang=zh-CN",
+   "files": [
+    {
+     "name": "ServerBox_v1.0.2129_arm64.apk",
+     "size": 61163581,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/flutter_server_box-v1.0.2129/ServerBox_v1.0.2129_arm64.apk",
+     "platform": "android"
+    },
+    {
+     "name": "ServerBox_v1.0.2129_amd64.deb",
+     "size": 70422196,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/flutter_server_box-v1.0.2129/ServerBox_v1.0.2129_amd64.deb",
+     "platform": "linux"
+    },
+    {
+     "name": "ServerBox-1.0.2129-arm64.dmg",
+     "size": 69080701,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/flutter_server_box-v1.0.2129/ServerBox-1.0.2129-arm64.dmg",
+     "platform": "macos"
+    },
+    {
+     "name": "ServerBox_v1.0.2129_windows_amd64.exe",
+     "size": 48000223,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/flutter_server_box-v1.0.2129/ServerBox_v1.0.2129_windows_amd64.exe",
+     "platform": "windows"
+    }
+   ],
+   "updated_at": "2026-12-19"
+  },
+  {
+   "slug": "Zevi",
+   "name": "Zevi",
+   "version": "v15.0.3",
+   "description": "Zevi 工具集，随源仓库发布多平台安装包。",
+   "license": "",
+   "platform": "cross",
+   "category": "tool",
+   "size_bytes": 270725061,
+   "source_url": "https://github.com/BaiXiaoTao520/Zevi",
+   "homepage": "https://github.com/BaiXiaoTao520/Zevi",
+   "files": [
+    {
+     "name": "Zevi-15.0.3-arm64-v8a.apk",
+     "size": 270725061,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/Zevi-v15.0.3/Zevi-15.0.3-arm64-v8a.apk",
+     "platform": "android"
+    }
+   ],
+   "updated_at": "2026-12-19"
+  },
+  {
+   "slug": "electerm",
+   "name": "electerm",
+   "version": "v6.6.6",
+   "description": "开源 SSH / SFTP / 串口终端，跨平台，支持多标签与会话同步。",
+   "license": "MIT",
+   "platform": "cross",
+   "category": "tool",
+   "size_bytes": 313645834,
+   "source_url": "https://github.com/electerm/electerm",
+   "homepage": "https://electerm.org/",
+   "files": [
+    {
+     "name": "electerm-6.6.6-linux-amd64-legacy.deb",
+     "size": 75578052,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/electerm-v6.6.6/electerm-6.6.6-linux-amd64-legacy.deb",
+     "platform": "linux"
+    },
+    {
+     "name": "electerm-6.6.6-mac-arm64.dmg",
+     "size": 125091606,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/electerm-v6.6.6/electerm-6.6.6-mac-arm64.dmg",
+     "platform": "macos"
+    },
+    {
+     "name": "electerm-6.6.6-win-arm64-installer.exe",
+     "size": 112976176,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/electerm-v6.6.6/electerm-6.6.6-win-arm64-installer.exe",
+     "platform": "windows"
+    }
+   ],
+   "updated_at": "2026-12-19"
+  }
+ ]
+}
