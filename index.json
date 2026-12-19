@@ -5,7 +5,7 @@
   {
    "slug": "amcl",
    "name": "AMCL",
-   "version": "v1.0.8",
+   "version": "1.0.8",
    "description": "AMCL 鸿蒙版 Minecraft Java 版启动器，侧载安装包（.hap）。",
    "license": "GPL-3.0",
    "platform": "harmony",
@@ -26,7 +26,7 @@
   {
    "slug": "axolotl",
    "name": "Axolotl Launcher",
-   "version": "v1.11.6",
+   "version": "1.11.6",
    "description": "Axolotl 跨平台 Minecraft 启动器，支持 Windows / macOS / Linux。",
    "license": "GPL-3.0",
    "platform": "cross",
@@ -80,7 +80,7 @@
   {
    "slug": "HMCL",
    "name": "HMCL",
-   "version": "v3.17.3",
+   "version": "3.17.3",
    "description": "Hello Minecraft! Launcher，最老牌的跨平台 MC 启动器之一。",
    "license": "GPL-3.0",
    "platform": "cross",
@@ -107,7 +107,7 @@
   {
    "slug": "zpcl",
    "name": "ZPCL Launcher",
-   "version": "v1.5.9",
+   "version": "1.5.9",
    "description": "安卓端的 PCL 风格 Minecraft 启动器。",
    "license": "GPL-3.0",
    "platform": "android",
@@ -149,7 +149,7 @@
   {
    "slug": "MobileGlues",
    "name": "MobileGlues",
-   "version": "V2.0.1.1",
+   "version": "2.0.1.1",
    "description": "安卓平台的 OpenGL 转译层，给手机端 MC 补渲染兼容性。",
    "license": "LGPL-2.1",
    "platform": "android",
@@ -191,7 +191,7 @@
   {
    "slug": "FFmpeg",
    "name": "FFmpeg (BtbN)",
-   "version": "latest",
+   "version": "",
    "description": "BtbN 构建的 FFmpeg 预编译版，Windows / Linux 通用压缩包。",
    "license": "GPL-3.0",
    "platform": "cross",
@@ -260,7 +260,7 @@
   {
    "slug": "FloralNotepaper",
    "name": "Floral Notepaper",
-   "version": "v1.2.0",
+   "version": "1.2.0",
    "description": "花笺笔记，轻量本地笔记应用，跨平台。",
    "license": "MIT",
    "platform": "cross",
@@ -314,7 +314,7 @@
   {
    "slug": "flutter_server_box",
    "name": "ServerBox",
-   "version": "v1.0.2129",
+   "version": "1.0.2129",
    "description": "服务器状态监控面板，看 CPU / 内存 / 网络，跨平台。",
    "license": "Apache-2.0",
    "platform": "cross",
@@ -353,7 +353,7 @@
   {
    "slug": "Zevi",
    "name": "Zevi",
-   "version": "v15.0.3",
+   "version": "15.0.3",
    "description": "Zevi 工具集，随源仓库发布多平台安装包。",
    "license": "",
    "platform": "cross",
@@ -374,7 +374,7 @@
   {
    "slug": "electerm",
    "name": "electerm",
-   "version": "v6.6.6",
+   "version": "6.6.6",
    "description": "开源 SSH / SFTP / 串口终端，跨平台，支持多标签与会话同步。",
    "license": "MIT",
    "platform": "cross",
