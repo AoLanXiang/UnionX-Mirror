@@ -90,10 +90,11 @@
      "name": "FCL-release-1.3.5.3-arm64-v8a.apk",
      "size": 167222552,
      "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/FoldCraftLauncher-1.3.5.3/FCL-release-1.3.5.3-arm64-v8a.apk",
-     "platform": "android"
+     "platform": "android",
+     "arch": "arm64"
     }
    ],
-   "updated_at": "2026-12-19"
+   "updated_at": "2026-12-20"
   },
   {
    "slug": "HMCL",
@@ -162,10 +163,11 @@
      "name": "ZalithLauncher-2.9.3-arm64-v8a.apk",
      "size": 183785364,
      "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/ZalithLauncher2-2.9.3/ZalithLauncher-2.9.3-arm64-v8a.apk",
-     "platform": "android"
+     "platform": "android",
+     "arch": "arm64"
     }
    ],
-   "updated_at": "2026-12-19"
+   "updated_at": "2026-12-20"
   },
   {
    "slug": "MobileGlues",
@@ -183,10 +185,11 @@
      "name": "MobileGlues_2.0.1.1.apk",
      "size": 11524835,
      "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/MobileGlues-V2.0.1.1/MobileGlues_2.0.1.1.apk",
-     "platform": "android"
+     "platform": "android",
+     "arch": "any"
     }
    ],
-   "updated_at": "2026-12-19"
+   "updated_at": "2026-12-20"
   },
   {
    "slug": "7zip",
@@ -194,30 +197,80 @@
    "version": "26.06",
    "description": "7-Zip 官方压缩工具，Windows 64 位安装包，开源免费。",
    "license": "LGPL-2.1",
-   "platform": "windows",
+   "platform": "cross",
    "category": "tool",
-   "size_bytes": 1659704,
+   "size_bytes": 9953945,
    "source_url": "https://github.com/ip7z/7zip",
    "homepage": "https://www.7-zip.org/",
    "files": [
     {
+     "name": "7z2606-arm64.exe",
+     "size": 1589681,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/7zip-26.06/7z2606-arm64.exe",
+     "platform": "win",
+     "arch": "arm64"
+    },
+    {
+     "name": "7z2606-linux-arm.tar.xz",
+     "size": 1211336,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/7zip-26.06/7z2606-linux-arm.tar.xz",
+     "platform": "linux",
+     "arch": "arm32"
+    },
+    {
+     "name": "7z2606-linux-arm64.tar.xz",
+     "size": 1326668,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/7zip-26.06/7z2606-linux-arm64.tar.xz",
+     "platform": "linux",
+     "arch": "arm64"
+    },
+    {
+     "name": "7z2606-linux-x64.tar.xz",
+     "size": 1575552,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/7zip-26.06/7z2606-linux-x64.tar.xz",
+     "platform": "linux",
+     "arch": "x64"
+    },
+    {
+     "name": "7z2606-mac-x64.tar.xz",
+     "size": 1025228,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/7zip-26.06/7z2606-mac-x64.tar.xz",
+     "platform": "mac",
+     "arch": "x64"
+    },
+    {
+     "name": "7z2606-mac.tar.xz",
+     "size": 965712,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/7zip-26.06/7z2606-mac.tar.xz",
+     "platform": "mac",
+     "arch": "any"
+    },
+    {
      "name": "7z2606-x64.exe",
      "size": 1659704,
      "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/7zip-26.06/7z2606-x64.exe",
-     "platform": "windows"
+     "platform": "win",
+     "arch": "x64"
+    },
+    {
+     "name": "7zr.exe",
+     "size": 600064,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/7zip-26.06/7zr.exe",
+     "platform": "win",
+     "arch": "any"
     }
    ],
-   "updated_at": "2026-12-19"
+   "updated_at": "2026-12-20"
   },
   {
    "slug": "FFmpeg",
    "name": "FFmpeg (BtbN)",
-   "version": "",
+   "version": "latest",
    "description": "BtbN 构建的 FFmpeg 预编译版，Windows / Linux 通用压缩包。",
    "license": "GPL-3.0",
    "platform": "cross",
    "category": "tool",
-   "size_bytes": 271080814,
+   "size_bytes": 370362117,
    "source_url": "https://github.com/BtbN/FFmpeg-Builds",
    "homepage": "",
    "files": [
@@ -225,16 +278,32 @@
      "name": "ffmpeg-master-latest-linux64-gpl.tar.xz",
      "size": 65037816,
      "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/FFmpeg-latest/ffmpeg-master-latest-linux64-gpl.tar.xz",
-     "platform": "linux"
+     "platform": "linux",
+     "arch": "x64"
     },
     {
      "name": "ffmpeg-master-latest-win64-gpl.zip",
      "size": 206042998,
      "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/FFmpeg-latest/ffmpeg-master-latest-win64-gpl.zip",
-     "platform": "windows"
+     "platform": "win",
+     "arch": "any"
+    },
+    {
+     "name": "ffmpeg-n8.1-latest-linuxarm64-lgpl-shared-8.1.tar.xz",
+     "size": 42299140,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/FFmpeg-latest/ffmpeg-n8.1-latest-linuxarm64-lgpl-shared-8.1.tar.xz",
+     "platform": "linux",
+     "arch": "arm64"
+    },
+    {
+     "name": "ffmpeg-n8.1-latest-winarm64-lgpl-shared-8.1.zip",
+     "size": 56982163,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/FFmpeg-latest/ffmpeg-n8.1-latest-winarm64-lgpl-shared-8.1.zip",
+     "platform": "win",
+     "arch": "arm64"
     }
    ],
-   "updated_at": "2026-12-19"
+   "updated_at": "2026-12-20"
   },
   {
    "slug": "ffmpeg-full",
@@ -242,7 +311,7 @@
    "version": "2026.12.7-r3",
    "description": "FFmpeg 全家桶安装包，内置完整编码器集合，免配置直接可用。",
    "license": "GPL-3.0",
-   "platform": "windows",
+   "platform": "win",
    "category": "tool",
    "size_bytes": 29969488,
    "source_url": "https://github.com/Dominic485649/ffmpeg-full",
@@ -252,10 +321,11 @@
      "name": "ffmpeg-full-2026.12.7-r3-setup.exe",
      "size": 29969488,
      "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/ffmpeg-full-2026.12.7-r3/ffmpeg-full-2026.12.7-r3-setup.exe",
-     "platform": "windows"
+     "platform": "win",
+     "arch": "any"
     }
    ],
-   "updated_at": "2026-12-19"
+   "updated_at": "2026-12-20"
   },
   {
    "slug": "FFmpegFreeUI",
@@ -263,20 +333,28 @@
    "version": "6.6.12",
    "description": "FFmpeg 的 Windows 图形界面，拖入文件就能转码，不用记命令。",
    "license": "MIT",
-   "platform": "windows",
+   "platform": "win",
    "category": "tool",
-   "size_bytes": 15093920,
+   "size_bytes": 28413088,
    "source_url": "https://github.com/Lake1059/FFmpegFreeUI",
    "homepage": "https://ffmpegfreeui.top",
    "files": [
     {
+     "name": "FFmpegFreeUI.arm64.exe",
+     "size": 13319168,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/FFmpegFreeUI-6.6.12/FFmpegFreeUI.arm64.exe",
+     "platform": "win",
+     "arch": "arm64"
+    },
+    {
      "name": "FFmpegFreeUI.x64.exe",
      "size": 15093920,
      "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/FFmpegFreeUI-6.6.12/FFmpegFreeUI.x64.exe",
-     "platform": "windows"
+     "platform": "win",
+     "arch": "x64"
     }
    ],
-   "updated_at": "2026-12-19"
+   "updated_at": "2026-12-20"
   },
   {
    "slug": "FloralNotepaper",
@@ -351,10 +429,11 @@
      "name": "rikkahub-3.4.0-arm64-v8a.apk",
      "size": 17176566,
      "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/rikkahub-3.4.0/rikkahub-3.4.0-arm64-v8a.apk",
-     "platform": "android"
+     "platform": "android",
+     "arch": "arm64"
     }
    ],
-   "updated_at": "2026-12-19"
+   "updated_at": "2026-12-20"
   },
   {
    "slug": "flutter_server_box",
