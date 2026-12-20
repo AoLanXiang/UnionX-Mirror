@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19",
+ "updated_at": "2026-12-20",
  "count": 16,
  "mirrors": [
   {
@@ -8,7 +8,7 @@
    "version": "1.0.8",
    "description": "AMCL 鸿蒙版 Minecraft Java 版启动器，侧载安装包（.hap）。",
    "license": "GPL-3.0",
-   "platform": "harmony",
+   "platform": "android",
    "category": "starter",
    "size_bytes": 126737480,
    "source_url": "https://github.com/LZZLHY/amcl",
@@ -18,10 +18,11 @@
      "name": "amcl-v1.0.8-sideload-unsigned.hap",
      "size": 126737480,
      "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/amcl-v1.0.8/amcl-v1.0.8-sideload-unsigned.hap",
-     "platform": "android"
+     "platform": "android",
+     "arch": "any"
     }
    ],
-   "updated_at": "2026-12-19"
+   "updated_at": "2026-12-20"
   },
   {
    "slug": "axolotl",
@@ -31,30 +32,47 @@
    "license": "GPL-3.0",
    "platform": "cross",
    "category": "starter",
-   "size_bytes": 366231013,
+   "size_bytes": 537431980,
    "source_url": "https://github.com/Mystic-Stars/Axolotl",
    "homepage": "https://www.axlmc.org",
    "files": [
     {
+     "name": "Axolotl.Launcher-1.11.6-1.aarch64.rpm",
+     "size": 95058148,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/axolotl-v1.11.6/Axolotl.Launcher-1.11.6-1.aarch64.rpm",
+     "platform": "linux",
+     "arch": "arm64"
+    },
+    {
      "name": "Axolotl.Launcher_1.11.6_amd64.deb",
      "size": 97831918,
      "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/axolotl-v1.11.6/Axolotl.Launcher_1.11.6_amd64.deb",
-     "platform": "linux"
+     "platform": "linux",
+     "arch": "x64"
     },
     {
      "name": "Axolotl.Launcher_1.11.6_universal.dmg",
      "size": 186262601,
      "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/axolotl-v1.11.6/Axolotl.Launcher_1.11.6_universal.dmg",
-     "platform": "macos"
+     "platform": "mac",
+     "arch": "any"
+    },
+    {
+     "name": "Axolotl_Launcher_1.11.6_arm64_nsis-setup.exe",
+     "size": 76142819,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/axolotl-v1.11.6/Axolotl_Launcher_1.11.6_arm64_nsis-setup.exe",
+     "platform": "win",
+     "arch": "arm64"
     },
     {
      "name": "Axolotl_Launcher_1.11.6_x64_modern-setup.exe",
      "size": 82136494,
      "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/axolotl-v1.11.6/Axolotl_Launcher_1.11.6_x64_modern-setup.exe",
-     "platform": "windows"
+     "platform": "win",
+     "arch": "x64"
     }
    ],
-   "updated_at": "2026-12-19"
+   "updated_at": "2026-12-20"
   },
   {
    "slug": "FoldCraftLauncher",
@@ -93,16 +111,18 @@
      "name": "HMCL-3.17.3.deb",
      "size": 11005518,
      "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/HMCL-v3.17.3/HMCL-3.17.3.deb",
-     "platform": "linux"
+     "platform": "linux",
+     "arch": "any"
     },
     {
      "name": "HMCL-3.17.3.exe",
      "size": 12109954,
      "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/HMCL-v3.17.3/HMCL-3.17.3.exe",
-     "platform": "windows"
+     "platform": "win",
+     "arch": "any"
     }
    ],
-   "updated_at": "2026-12-19"
+   "updated_at": "2026-12-20"
   },
   {
    "slug": "zpcl",
@@ -120,10 +140,11 @@
      "name": "ZPCL-Launcher-1.5.9-arm64-v8a.apk",
      "size": 188207750,
      "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/zpcl-v1.5.9/ZPCL-Launcher-1.5.9-arm64-v8a.apk",
-     "platform": "android"
+     "platform": "android",
+     "arch": "arm64"
     }
    ],
-   "updated_at": "2026-12-19"
+   "updated_at": "2026-12-20"
   },
   {
    "slug": "ZalithLauncher2",
@@ -265,30 +286,54 @@
    "license": "MIT",
    "platform": "cross",
    "category": "tool",
-   "size_bytes": 69103332,
+   "size_bytes": 146446148,
    "source_url": "https://github.com/Achilng/floral-notepaper",
    "homepage": "https://github.com/Achilng/floral-notepaper",
    "files": [
     {
-     "name": "floral-notepaper_1.2.0_amd64.deb",
-     "size": 22915394,
-     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/FloralNotepaper-v1.2.0/floral-notepaper_1.2.0_amd64.deb",
-     "platform": "linux"
+     "name": "floral-notepaper_1.2.0.exe",
+     "size": 31535952,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/FloralNotepaper-v1.2.0/floral-notepaper_1.2.0.exe",
+     "platform": "win",
+     "arch": "any"
+    },
+    {
+     "name": "floral-notepaper_1.2.0_aarch64-setup.exe",
+     "size": 18771496,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/FloralNotepaper-v1.2.0/floral-notepaper_1.2.0_aarch64-setup.exe",
+     "platform": "win",
+     "arch": "arm64"
     },
     {
      "name": "floral-notepaper_1.2.0_aarch64.dmg",
      "size": 26960578,
      "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/FloralNotepaper-v1.2.0/floral-notepaper_1.2.0_aarch64.dmg",
-     "platform": "macos"
+     "platform": "mac",
+     "arch": "arm64"
+    },
+    {
+     "name": "floral-notepaper_1.2.0_amd64.deb",
+     "size": 22915394,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/FloralNotepaper-v1.2.0/floral-notepaper_1.2.0_amd64.deb",
+     "platform": "linux",
+     "arch": "x64"
     },
     {
      "name": "floral-notepaper_1.2.0_x64-setup.exe",
      "size": 19227360,
      "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/FloralNotepaper-v1.2.0/floral-notepaper_1.2.0_x64-setup.exe",
-     "platform": "windows"
+     "platform": "win",
+     "arch": "x64"
+    },
+    {
+     "name": "floral-notepaper_1.2.0_x64.dmg",
+     "size": 27035368,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/FloralNotepaper-v1.2.0/floral-notepaper_1.2.0_x64.dmg",
+     "platform": "mac",
+     "arch": "x64"
     }
    ],
-   "updated_at": "2026-12-19"
+   "updated_at": "2026-12-20"
   },
   {
    "slug": "rikkahub",
@@ -319,36 +364,47 @@
    "license": "Apache-2.0",
    "platform": "cross",
    "category": "tool",
-   "size_bytes": 248666701,
+   "size_bytes": 323396791,
    "source_url": "https://github.com/LollipopKit/flutter_server_box",
    "homepage": "https://serverbox.lollipopkit.com/?lang=zh-CN",
    "files": [
     {
-     "name": "ServerBox_v1.0.2129_arm64.apk",
-     "size": 61163581,
-     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/flutter_server_box-v1.0.2129/ServerBox_v1.0.2129_arm64.apk",
-     "platform": "android"
-    },
-    {
-     "name": "ServerBox_v1.0.2129_amd64.deb",
-     "size": 70422196,
-     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/flutter_server_box-v1.0.2129/ServerBox_v1.0.2129_amd64.deb",
-     "platform": "linux"
+     "name": "ServerBox-1.0.2129-amd64.dmg",
+     "size": 74730090,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/flutter_server_box-v1.0.2129/ServerBox-1.0.2129-amd64.dmg",
+     "platform": "mac",
+     "arch": "x64"
     },
     {
      "name": "ServerBox-1.0.2129-arm64.dmg",
      "size": 69080701,
      "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/flutter_server_box-v1.0.2129/ServerBox-1.0.2129-arm64.dmg",
-     "platform": "macos"
+     "platform": "mac",
+     "arch": "arm64"
+    },
+    {
+     "name": "ServerBox_v1.0.2129_amd64.deb",
+     "size": 70422196,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/flutter_server_box-v1.0.2129/ServerBox_v1.0.2129_amd64.deb",
+     "platform": "linux",
+     "arch": "x64"
+    },
+    {
+     "name": "ServerBox_v1.0.2129_arm64.apk",
+     "size": 61163581,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/flutter_server_box-v1.0.2129/ServerBox_v1.0.2129_arm64.apk",
+     "platform": "android",
+     "arch": "arm64"
     },
     {
      "name": "ServerBox_v1.0.2129_windows_amd64.exe",
      "size": 48000223,
      "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/flutter_server_box-v1.0.2129/ServerBox_v1.0.2129_windows_amd64.exe",
-     "platform": "windows"
+     "platform": "win",
+     "arch": "x64"
     }
    ],
-   "updated_at": "2026-12-19"
+   "updated_at": "2026-12-20"
   },
   {
    "slug": "Zevi",
@@ -356,7 +412,7 @@
    "version": "15.0.3",
    "description": "Zevi 工具集，随源仓库发布多平台安装包。",
    "license": "",
-   "platform": "cross",
+   "platform": "android",
    "category": "tool",
    "size_bytes": 270725061,
    "source_url": "https://github.com/BaiXiaoTao520/Zevi",
@@ -366,10 +422,11 @@
      "name": "Zevi-15.0.3-arm64-v8a.apk",
      "size": 270725061,
      "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/Zevi-v15.0.3/Zevi-15.0.3-arm64-v8a.apk",
-     "platform": "android"
+     "platform": "android",
+     "arch": "arm64"
     }
    ],
-   "updated_at": "2026-12-19"
+   "updated_at": "2026-12-20"
   },
   {
    "slug": "electerm",
@@ -379,30 +436,54 @@
    "license": "MIT",
    "platform": "cross",
    "category": "tool",
-   "size_bytes": 313645834,
+   "size_bytes": 589674003,
    "source_url": "https://github.com/electerm/electerm",
    "homepage": "https://electerm.org/",
    "files": [
     {
+     "name": "electerm-6.6.6-linux-aarch64-legacy.rpm",
+     "size": 63431548,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/electerm-v6.6.6/electerm-6.6.6-linux-aarch64-legacy.rpm",
+     "platform": "linux",
+     "arch": "arm64"
+    },
+    {
      "name": "electerm-6.6.6-linux-amd64-legacy.deb",
      "size": 75578052,
      "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/electerm-v6.6.6/electerm-6.6.6-linux-amd64-legacy.deb",
-     "platform": "linux"
+     "platform": "linux",
+     "arch": "x64"
     },
     {
      "name": "electerm-6.6.6-mac-arm64.dmg",
      "size": 125091606,
      "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/electerm-v6.6.6/electerm-6.6.6-mac-arm64.dmg",
-     "platform": "macos"
+     "platform": "mac",
+     "arch": "arm64"
+    },
+    {
+     "name": "electerm-6.6.6-mac10-x64.dmg",
+     "size": 94077791,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/electerm-v6.6.6/electerm-6.6.6-mac10-x64.dmg",
+     "platform": "mac",
+     "arch": "x64"
     },
     {
      "name": "electerm-6.6.6-win-arm64-installer.exe",
      "size": 112976176,
      "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/electerm-v6.6.6/electerm-6.6.6-win-arm64-installer.exe",
-     "platform": "windows"
+     "platform": "win",
+     "arch": "arm64"
+    },
+    {
+     "name": "electerm-6.6.6-win-x64-installer.exe",
+     "size": 118518830,
+     "url": "https://github.com/AoLanXiang/UnionX-Mirror/releases/download/electerm-v6.6.6/electerm-6.6.6-win-x64-installer.exe",
+     "platform": "win",
+     "arch": "x64"
     }
    ],
-   "updated_at": "2026-12-19"
+   "updated_at": "2026-12-20"
   }
  ]
 }
